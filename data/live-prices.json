@@ -1,16 +1,20 @@
 {
-  "generatedAt": "2026-12-17T01:53:22.132Z",
+  "generatedAt": "2026-12-17T18:11:14.048Z",
   "provider": "Yahoo Finance chart API",
   "prices": {
     "SQQQ": {
       "symbol": "SQQQ",
-      "latestPrice": 47.66,
-      "previousClose": 50.64,
-      "latestDate": "2026-12-16",
-      "priceTimestamp": "2026-12-16T21:00:01.000Z",
+      "latestPrice": 41.9,
+      "previousClose": 47.66,
+      "latestDate": "2026-12-17",
+      "priceTimestamp": "2026-12-17T18:11:12.000Z",
       "currency": "USD",
       "exchangeName": "NGM",
       "history": [
+        {
+          "datetime": "2026-12-17",
+          "close": 41.9
+        },
         {
           "datetime": "2026-12-16",
           "close": 47.66

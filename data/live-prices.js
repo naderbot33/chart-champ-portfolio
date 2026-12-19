@@ -1,5 +1,5 @@
 window.PORTFOLIO_LIVE_PRICES = {
-  "generatedAt": "2026-12-18T21:40:47.580Z",
+  "generatedAt": "2026-12-19T00:53:40.550Z",
   "provider": "Yahoo Finance chart API",
   "prices": {
     "SQQQ": {

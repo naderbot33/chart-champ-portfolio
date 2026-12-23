@@ -1,19 +1,19 @@
 window.PORTFOLIO_LIVE_PRICES = {
-  "generatedAt": "2026-12-22T19:47:13.875Z",
+  "generatedAt": "2026-12-23T00:07:44.963Z",
   "provider": "Yahoo Finance chart API",
   "prices": {
     "SQQQ": {
       "symbol": "SQQQ",
-      "latestPrice": 41.015,
+      "latestPrice": 40.77,
       "previousClose": 39.23,
       "latestDate": "2026-12-22",
-      "priceTimestamp": "2026-12-22T19:47:11.000Z",
+      "priceTimestamp": "2026-12-22T21:00:00.000Z",
       "currency": "USD",
       "exchangeName": "NGM",
       "history": [
         {
           "datetime": "2026-12-22",
-          "close": 41.015
+          "close": 40.77
         },
         {
           "datetime": "2026-12-21",
@@ -1014,10 +1014,6 @@ window.PORTFOLIO_LIVE_PRICES = {
         {
           "datetime": "2025-12-23",
           "close": 67.24
-        },
-        {
-          "datetime": "2025-12-22",
-          "close": 68.21
         }
       ]
     }
